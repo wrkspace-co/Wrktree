@@ -1,0 +1,43 @@
+{
+  "id": 1,
+  "banner_url": "https://www.google.com",
+  "logo_url": "https://www.google.com",
+  "title": "Hello world",
+  "colors": {
+    "light": {
+      "background": "#f8fafc",
+      "foreground": "#171717"
+    },
+    "dark": {
+      "background": "#171717",
+      "foreground": "#e2e8f0"
+    }
+  },
+  "main_cta": {
+    "active": true,
+    "label": "Get started",
+    "url": "https://www.google.com",
+    "promotion": {
+      "active": true,
+      "type": "percentage",
+      "value": 50
+    }
+  },
+  "contacts": [
+    {
+      "active": true,
+      "type": "email",
+      "value": "oW5Z5@example.com"
+    },
+    {
+      "active": true,
+      "type": "phone",
+      "value": "1234567890"
+    },
+    {
+      "active": true,
+      "type": "whatsapp",
+      "value": "1234567890"
+    }
+  ]
+}
