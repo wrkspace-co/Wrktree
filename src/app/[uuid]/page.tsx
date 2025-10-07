@@ -1,12 +1,14 @@
 "use client";
 
 import ThemeToggle from "@/@components/ThemeToggle";
-import useSettings from "@/@hooks/useSettings";
+import BannerMain from "./_components/BannerMain";
+import LinkList from "./_components/LinkList";
 
 export default function page() {
-  const settings = useSettings()
-
   return (
-    <div>{settings.title}</div>
+    <div className="flex flex-col gap-y-16 bg-background">
+      <BannerMain />
+      <LinkList />
+    </div>
   )
 }

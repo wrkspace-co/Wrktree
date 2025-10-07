@@ -1,8 +1,10 @@
 {
   "id": 1,
-  "banner_url": "https://www.google.com",
-  "logo_url": "https://www.google.com",
+  "photo_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg",
+  "banner_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg",
+  "logo_url": "https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/vercel-text.png",
   "title": "Hello world",
+  "description": "Deserunt reprehenderit ea do ullamco nostrud voluptate in.",
   "colors": {
     "light": {
       "background": "#f8fafc",
@@ -15,15 +17,24 @@
   },
   "main_cta": {
     "active": true,
-    "label": "Get started",
+    "label": "Get this template now!",
     "url": "https://www.google.com",
     "promotion": {
       "active": true,
       "type": "percentage",
-      "value": 50
+      "value": 50,
+      "timeout": {
+        "active": true,
+        "countdown": 600
+      }
     }
   },
   "contacts": [
+    {
+      "active": true,
+      "type": "address",
+      "value": "123 Main Street, Anytown, USA"
+    },
     {
       "active": true,
       "type": "email",
