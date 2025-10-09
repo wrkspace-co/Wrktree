@@ -1,9 +1,26 @@
 import ContactType from "@/@consts/ContactType";
+import SectionType from "@/@consts/SectionType";
 
 export interface Contact {
   active: boolean;
   type: ContactType;
   value: string;
+}
+
+export interface Link {
+  id: number;
+  active: boolean;
+  label: string;
+  url: string;
+  background_image_url: string;
+}
+
+export interface Section {
+  id: number;
+  type: SectionType;
+  title: string;
+  links?: Link[]
+  url?: string
 }
 
 export interface MainCTA {
@@ -39,6 +56,7 @@ export default interface Settings {
   description?: string;
   main_cta: MainCTA;
   contacts: Contact[];
+  sections: Section[]
   default_theme: ThemeVariant;
   colors: SettingsColors;
 }

@@ -50,5 +50,111 @@
       "type": "whatsapp",
       "value": "1234567890"
     }
+  ],
+  "sections": [
+    {
+      "id": 1,
+      "type": "slider",
+      "title": "Discover more",
+      "links": [
+        {
+          "id": 1,
+          "active": true,
+          "label": "Home",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 2,
+          "active": true,
+          "label": "About",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 3,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 4,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 5,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 6,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "list",
+      "title": "All",
+      "links": [
+        {
+          "id": 1,
+          "active": true,
+          "label": "Home",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 2,
+          "active": true,
+          "label": "About",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 3,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 4,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 5,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        },
+        {
+          "id": 6,
+          "active": true,
+          "label": "Contact",
+          "url": "https://www.google.com",
+          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "video",
+      "title": "Video",
+      "url": "https://youtube.com/watch?v=dQw4w9WgXcQ"
+    }
   ]
 }
