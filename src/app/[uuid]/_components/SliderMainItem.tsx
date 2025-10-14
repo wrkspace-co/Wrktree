@@ -28,9 +28,10 @@ export default function SliderMainItem(props: Props) {
           <div className="w-full h-full absolute inset-0 z-[1] bg-gradient-to-t from-background to-transparent"></div>
         </>
       )}
-      <span className='absolute bottom-3 left-3 z-[3]'>
-        {link.label}
-      </span>
+      <div className="flex flex-col w-full overflow-hidden absolute bottom-3 left-3 z-[3]">
+        <span className="text-lg text-foreground leading-tight">{link.label}</span>
+        <span className="text-md text-foreground/75 w-full leading-tight whitespace-nowrap text-ellipsis overflow-hidden">{link.description}</span>
+      </div>
     </a>
   )
 }

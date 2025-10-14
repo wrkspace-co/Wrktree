@@ -37,7 +37,7 @@ export default function BannerContactsItem(props: Props) {
   return (
     <a
       href={href}
-      className="flex items-center justify-center flex-1 max-w-1/4 border border-foreground/[.1] bg-foreground/[.02] rounded-md p-2 aspect-square"
+      className="flex items-center justify-center flex-1 max-w-1/4 border border-foreground/[.075] bg-foreground/[.01] rounded-md p-2 aspect-square"
       target="_blank"
       rel="noopener noreferrer"
     >

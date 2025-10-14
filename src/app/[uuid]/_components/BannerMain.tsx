@@ -67,7 +67,7 @@ export default function BannerMain() {
           />
         </div>
       )}
-      <div className="relative z-[3] flex flex-col items-center px-3 pt-[100px]">
+      <div className="relative z-[3] flex flex-col items-center px-3 pt-[100px] mx-auto max-w-[468px]">
         {photoUrl && (
           <Image
             src={photoUrl}

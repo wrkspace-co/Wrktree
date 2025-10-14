@@ -22,9 +22,8 @@ export default function SliderMain(props: Props) {
           className='w-full'
           spaceBetween={16}
           slidesPerView={1.3}
-          pagination={{ clickable: true, dynamicBullets: true, }}
           mousewheel
-          modules={[Pagination, Mousewheel]}
+          modules={[Mousewheel]}
         >
           {section.links.map((link) => (
             <SwiperSlide key={link.id} className="flex first:ml-3 last:mr-3">

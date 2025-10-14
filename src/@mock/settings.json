@@ -7,12 +7,12 @@
   "description": "Deserunt reprehenderit ea do ullamco nostrud voluptate in.",
   "colors": {
     "light": {
-      "background": "#f8fafc",
-      "foreground": "#171717"
+      "background": "#f0f0f0",
+      "foreground": "#101010"
     },
     "dark": {
-      "background": "#171717",
-      "foreground": "#e2e8f0"
+      "background": "#101010",
+      "foreground": "#f0f0f0"
     }
   },
   "main_cta": {
@@ -61,6 +61,7 @@
           "id": 1,
           "active": true,
           "label": "Home",
+          "description": "Deserunt reprehenderit ea do ullamco nostrud voluptate in.",
           "url": "https://www.google.com",
           "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
         },
@@ -68,6 +69,7 @@
           "id": 2,
           "active": true,
           "label": "About",
+          "description": "Deserunt reprehenderit ea do ullamco nostrud voluptate in.",
           "url": "https://www.google.com",
           "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
         },
@@ -109,44 +111,26 @@
         {
           "id": 1,
           "active": true,
-          "label": "Home",
-          "url": "https://www.google.com",
-          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+          "label": "Our Website",
+          "icon": "link",
+          "description": "Know more about us and our services.",
+          "url": "https://www.google.com"
         },
         {
           "id": 2,
           "active": true,
-          "label": "About",
-          "url": "https://www.google.com",
-          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+          "label": "Learn with Us",
+          "icon": "link",
+          "description": "On your Youtube channel.",
+          "url": "https://www.google.com"
         },
         {
           "id": 3,
           "active": true,
-          "label": "Contact",
-          "url": "https://www.google.com",
-          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
-        },
-        {
-          "id": 4,
-          "active": true,
-          "label": "Contact",
-          "url": "https://www.google.com",
-          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
-        },
-        {
-          "id": 5,
-          "active": true,
-          "label": "Contact",
-          "url": "https://www.google.com",
-          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
-        },
-        {
-          "id": 6,
-          "active": true,
-          "label": "Contact",
-          "url": "https://www.google.com",
-          "background_image_url": "https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg"
+          "label": "Join into our community",
+          "icon": "link",
+          "description": "Talk with our friends on Discord.",
+          "url": "https://www.google.com"
         }
       ]
     },

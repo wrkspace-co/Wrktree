@@ -11,6 +11,8 @@ export interface Link {
   id: number;
   active: boolean;
   label: string;
+  icon?: string;
+  description?: string;
   url: string;
   background_image_url: string;
 }
